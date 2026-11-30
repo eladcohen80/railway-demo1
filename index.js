@@ -16,6 +16,9 @@ let nextId = 3
 app.get('/', (req, res) => {
   res.json({ message: 'Array API is running on Railway' })
 })
+app.get('/elad', (req, res) => {
+  res.json({ message: 'hi elad' })
+})
 app.get('/api/moshe',(req,res)=>{
   res.json({message:'Hello Moshe'})
 })
